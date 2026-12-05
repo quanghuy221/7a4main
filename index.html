@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gửi Lời Chúc Sinh Nhật Cô Bích Trâm — Học Sinh Lớp 7A4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet" />
+  <style>
+    :root{--sand:#E8DCC7;--paper:#EFE2CB;--sand-card:#E1D1B5;--oat:#D4B895;--sage:#8B9D83;--moss:#606C38;--clay:#B08B6E;--terracotta:#C66B3D;--ochre:#C08E3A;--espresso:#241C16;--espresso-mid:#4B3A2F;--ease-spring:cubic-bezier(0.34,1.45,0.64,1);--ease-out:cubic-bezier(0.22,1,0.36,1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;padding:0;background-color:var(--sand);background-image:radial-gradient(circle at 14% 10%,rgba(139,157,131,.28),transparent 44%),radial-gradient(circle at 86% 18%,rgba(192,142,58,.22),transparent 44%),radial-gradient(circle at 50% 90%,rgba(198,107,61,.14),transparent 50%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.14 0 0 0 0 0.11 0 0 0 0 0.09 0 0 0 0.025 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--espresso);font-family:"Epilogue",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.62;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    body.locked{overflow:hidden}
+    h1,h2,h3,h4,.serif{font-family:"Fraunces",Georgia,serif}
+    .welcome-veil{position:fixed;inset:0;z-index:120;background-color:rgba(232,220,199,.97);background-image:radial-gradient(circle at 20% 20%,rgba(139,157,131,.26),transparent 48%),radial-gradient(circle at 80% 80%,rgba(192,142,58,.24),transparent 48%);display:grid;place-items:center;padding:24px;cursor:pointer;transition:opacity .45s var(--ease-out),transform .45s var(--ease-out);will-change:opacity,transform}
+    .welcome-veil.leaving{opacity:0;transform:scale(1.03);pointer-events:none}
+    .welcome-card{max-width:440px;width:100%;background:var(--paper);border-radius:30px;padding:36px 28px;border:1.5px solid rgba(176,139,110,.55);box-shadow:0 24px 54px rgba(36,28,22,.12);text-align:center}
+    .welcome-emblem{width:66px;height:66px;border-radius:50%;margin:0 auto 16px;background:linear-gradient(135deg,var(--moss),var(--sage));color:var(--paper);display:grid;place-items:center;box-shadow:0 10px 22px rgba(96,108,56,.28)}
+    .welcome-card h2{margin:0 0 8px;font-size:clamp(1.6rem,4vw,2.15rem)}
+    .welcome-card p{margin:0 0 22px;font-size:15px;color:var(--espresso-mid)}
+    .tap-hint{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:99px;background:var(--espresso);color:var(--paper);font-size:14px;font-weight:700;animation:tapPulse 1.8s ease-in-out infinite}
+    @keyframes tapPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+    .petal-layer{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+    .petal{position:absolute;top:-40px;opacity:.55;will-change:transform;animation:driftDown var(--dur,16s) linear var(--delay,0s) infinite}
+    @keyframes driftDown{0%{transform:translate3d(0,-40px,0) rotate(0deg);opacity:0}10%{opacity:.55}90%{opacity:.45}100%{transform:translate3d(var(--drift,48px),108vh,0) rotate(320deg);opacity:0}}
+    #confettiCanvas{position:fixed;inset:0;pointer-events:none;z-index:75}
+    .island-shell{position:fixed;top:14px;left:0;right:0;z-index:80;display:flex;justify-content:center;padding:0 12px;pointer-events:none}
+    .dynamic-island{pointer-events:auto;width:min(362px,100%);background:linear-gradient(145deg,#2D221B,#1D1611);color:var(--paper);border-radius:32px;padding:9px 14px;box-shadow:0 14px 34px rgba(36,28,22,.34),0 0 0 1px rgba(212,184,149,.24);cursor:pointer;overflow:hidden;transition:width .44s var(--ease-spring),padding .44s var(--ease-spring),border-radius .44s var(--ease-spring),box-shadow .35s ease;will-change:width}
+    .dynamic-island.playing{box-shadow:0 18px 38px rgba(36,28,22,.38),0 0 0 1.5px rgba(192,142,58,.58)}
+    .dynamic-island.expanded{width:min(490px,100%);border-radius:28px;padding:15px 18px 18px;cursor:default}
+    .island-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer}
+    .island-meta{display:flex;align-items:center;gap:10px;min-width:0}
+    .disc-emblem{width:36px;height:36px;border-radius:50%;flex-shrink:0;background:conic-gradient(from 0deg,var(--terracotta),var(--ochre),var(--sage),var(--terracotta));display:grid;place-items:center;box-shadow:0 0 0 2px rgba(239,226,203,.14);animation:discSpin 6s linear infinite;animation-play-state:paused}
+    .dynamic-island.playing .disc-emblem{animation-play-state:running}
+    @keyframes discSpin{to{transform:rotate(360deg)}}
+    .disc-center{width:11px;height:11px;border-radius:50%;background:var(--espresso)}
+    .song-text{min-width:0}
+    .song-title{margin:0;font-size:13.5px;font-weight:700;color:var(--paper);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .song-sub{margin:1px 0 0;font-size:11.5px;color:var(--oat);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .island-right{display:flex;align-items:center;gap:7px;flex-shrink:0}
+    .eq-bars{display:flex;align-items:flex-end;gap:2.5px;height:16px;margin-right:2px}
+    .eq-bars span{width:3px;height:5px;border-radius:3px;background:var(--ochre)}
+    .dynamic-island.playing .eq-bars span:nth-child(1){animation:eqMove .6s ease-in-out infinite alternate}
+    .dynamic-island.playing .eq-bars span:nth-child(2){animation:eqMove .42s ease-in-out .1s infinite alternate}
+    .dynamic-island.playing .eq-bars span:nth-child(3){animation:eqMove .72s ease-in-out .18s infinite alternate}
+    .dynamic-island.playing .eq-bars span:nth-child(4){animation:eqMove .5s ease-in-out .06s infinite alternate}
+    .dynamic-island.playing .eq-bars span:nth-child(5){animation:eqMove .66s ease-in-out .14s infinite alternate}
+    @keyframes eqMove{0%{height:4px;background:var(--ochre)}100%{height:16px;background:var(--terracotta)}}
+    .pill-play-btn{width:30px;height:30px;border-radius:50%;border:none;background:rgba(239,226,203,.14);color:var(--paper);display:grid;place-items:center;cursor:pointer;transition:transform .25s var(--ease-spring),background-color .2s ease}
+    .pill-play-btn:hover{background:var(--terracotta);transform:scale(1.1)}
+    .pill-play-btn.close-x{display:none;background:rgba(239,226,203,.1);color:var(--oat)}
+    .dynamic-island.expanded .pill-play-btn.close-x{display:grid}
+    .pill-play-btn.close-x:hover{background:rgba(198,107,61,.88);color:var(--paper)}
+    .island-panel{max-height:0;opacity:0;transform:translateY(-6px);transition:max-height .4s var(--ease-spring),opacity .26s ease,transform .4s var(--ease-spring),margin-top .4s var(--ease-spring);pointer-events:none}
+    .dynamic-island.expanded .island-panel{max-height:240px;opacity:1;transform:translateY(0);margin-top:14px;pointer-events:auto}
+    .seek-wrap{padding:6px 0;cursor:pointer;touch-action:none}
+    .seek-bar{width:100%;height:6px;border-radius:99px;background:rgba(239,226,203,.16);position:relative}
+    .seek-fill{width:0%;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--terracotta),var(--ochre));position:relative}
+    .seek-thumb{position:absolute;right:-6px;top:50%;transform:translateY(-50%);width:13px;height:13px;border-radius:50%;background:var(--paper);box-shadow:0 2px 8px rgba(36,28,22,.45)}
+    .seek-times{display:flex;justify-content:space-between;font-size:11px;color:var(--oat);margin:2px 0 10px;font-variant-numeric:tabular-nums}
+    .panel-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+    .track-switchers{display:flex;flex-wrap:wrap;gap:5px}
+    .track-btn{border:none;border-radius:99px;padding:5px 10px;font-family:inherit;font-size:11.5px;font-weight:600;background:rgba(239,226,203,.1);color:var(--oat);cursor:pointer}
+    .track-btn.active{background:var(--terracotta);color:var(--paper)}
+    .transport{display:flex;align-items:center;gap:6px}
+    .round-btn{width:32px;height:32px;border-radius:50%;border:none;background:rgba(239,226,203,.12);color:var(--paper);display:grid;place-items:center;cursor:pointer;font-family:inherit;font-size:10.5px;font-weight:700;transition:transform .24s var(--ease-spring),background-color .2s ease}
+    .round-btn:hover{background:rgba(239,226,203,.22);transform:scale(1.1)}
+    .round-btn.primary{width:38px;height:38px;background:var(--terracotta)}
+    .volume-row{display:flex;align-items:center;gap:10px;padding-top:10px;border-top:1px solid rgba(239,226,203,.1)}
+    .vol-icon-btn{width:28px;height:28px;border-radius:50%;border:none;background:transparent;color:var(--oat);display:grid;place-items:center;cursor:pointer;flex-shrink:0}
+    .vol-slider{-webkit-appearance:none;appearance:none;width:100%;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--terracotta) 0%,var(--ochre) 29%,rgba(239,226,203,.18) 29%);outline:none;cursor:pointer}
+    .vol-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;border-radius:50%;background:var(--paper);box-shadow:0 2px 6px rgba(36,28,22,.45);cursor:pointer}
+    .vol-slider::-moz-range-thumb{width:14px;height:14px;border:none;border-radius:50%;background:var(--paper);cursor:pointer}
+    .vol-pct{font-size:11px;color:var(--oat);min-width:34px;text-align:right;font-variant-numeric:tabular-nums}
+    .container{max-width:1120px;margin:0 auto;padding:96px 18px 80px;position:relative;z-index:2}
+    .intro-banner{text-align:center;margin-bottom:42px}
+    .class-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 15px;border-radius:99px;background:rgba(139,157,131,.3);color:var(--moss);font-size:13px;font-weight:700;margin-bottom:12px}
+    .intro-banner h1{font-size:clamp(2rem,4.8vw,3.4rem);line-height:1.08;margin:0 0 10px}
+    .intro-banner p{max-width:650px;margin:0 auto;font-size:16px;color:var(--espresso-mid)}
+    .student-paper-wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:28px;align-items:start;margin-bottom:56px}
+    @media(max-width:880px){.student-paper-wrap{grid-template-columns:1fr}}
+    .paper-composer{background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0px,transparent 33px,rgba(176,139,110,.26) 33px,rgba(176,139,110,.26) 34px);border-radius:28px;padding:32px 28px 28px;border:1.5px solid rgba(176,139,110,.55);box-shadow:0 20px 44px rgba(36,28,22,.08);position:relative;overflow:hidden}
+    @media(max-width:520px){.paper-composer{padding:22px 16px;border-radius:22px}}
+    .floral-corner{position:absolute;top:-8px;right:-8px;width:118px;height:118px;pointer-events:none;opacity:.9;transform-origin:top right;animation:gentleSway 6s ease-in-out infinite alternate}
+    @keyframes gentleSway{from{transform:rotate(-2deg)}to{transform:rotate(2.5deg)}}
+    .paper-composer h2{margin:0 0 14px;font-size:clamp(1.45rem,2.8vw,1.95rem)}
+    .line-field{margin-bottom:16px}
+    .line-field label{display:block;font-size:12.5px;font-weight:700;color:var(--moss);margin-bottom:4px}
+    .line-input,.line-textarea{width:100%;background:transparent;border:none;border-bottom:1.5px dashed rgba(176,139,110,.72);padding:6px 4px 8px;font-family:"Fraunces",Georgia,serif;font-size:17px;line-height:34px;color:var(--espresso);outline:none}
+    .line-input:focus,.line-textarea:focus{border-bottom-color:var(--terracotta)}
+    .line-textarea{resize:vertical;min-height:104px}
+    .paper-auth-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px;margin-top:18px}
+    .stamp-spot{min-width:112px;min-height:104px;display:flex;align-items:center;justify-content:center}
+    .stamp-placeholder{width:92px;height:92px;border-radius:50%;border:1.5px dashed rgba(176,139,110,.55);display:grid;place-items:center;text-align:center;font-size:11.5px;color:rgba(75,58,47,.6);padding:8px}
+    .stamp-spot.stamped .stamp-placeholder{display:none}
+    .student-seal-svg{width:108px;height:108px;display:none;transform:rotate(-8deg)}
+    .stamp-spot.stamped .student-seal-svg{display:block;animation:stampThud .36s var(--ease-spring)}
+    @keyframes stampThud{from{transform:scale(1.45) rotate(-14deg);opacity:.4}to{transform:scale(1) rotate(-8deg);opacity:.94}}
+    .sign-spot{min-width:195px;text-align:center}
+    .sign-caption{font-size:12px;font-weight:700;color:var(--espresso-mid);margin-bottom:4px}
+    .sign-line{height:56px;border-bottom:1.5px solid rgba(36,28,22,.45);display:flex;align-items:center;justify-content:center;position:relative}
+    .ink-flourish{stroke-dasharray:360;stroke-dashoffset:360;transition:stroke-dashoffset .65s var(--ease-out)}
+    .sign-spot.signed .ink-flourish{stroke-dashoffset:0}
+    .signed-name-preview{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:19px;font-weight:700;color:var(--terracotta);opacity:0;transition:opacity .3s ease .2s}
+    .sign-spot.signed .signed-name-preview{opacity:1}
+    .paper-btn-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;padding-top:16px;border-top:1px dashed rgba(176,139,110,.48)}
+    .pair-btns{display:flex;flex-wrap:wrap;gap:10px}
+    .btn-organic{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border:none;border-radius:99px;padding:11px 22px;font-family:inherit;font-size:14.5px;font-weight:700;background:var(--terracotta);color:var(--paper);cursor:pointer;box-shadow:0 10px 22px rgba(198,107,61,.26);transition:transform .28s var(--ease-spring),background-color .2s ease}
+    .btn-organic:hover{background:#B45A2E;transform:translateY(-2px) scale(1.02)}
+    .btn-organic:active{transform:scale(.97)}
+    .btn-organic.ochre{background:var(--ochre);color:var(--espresso)}
+    .btn-organic.soft{background:rgba(36,28,22,.08);color:var(--espresso);box-shadow:none}
+    .btn-organic.moss{background:var(--moss);box-shadow:0 10px 22px rgba(96,108,56,.24)}
+    .form-status{margin-top:10px;font-size:13px;font-weight:600;color:var(--moss);min-height:20px}
+    .teacher-status-card{background:linear-gradient(155deg,rgba(192,142,58,.24),rgba(198,107,61,.14));border-radius:28px;padding:28px 24px;border:1.5px solid rgba(192,142,58,.5);box-shadow:0 18px 40px rgba(36,28,22,.07)}
+    .ochre-pill{display:inline-block;background:var(--ochre);color:var(--espresso);font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px;margin-bottom:12px}
+    .teacher-status-card h3{margin:0 0 12px;font-size:22px}
+    .teacher-paper-preview{background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,rgba(176,139,110,.22) 31px,rgba(176,139,110,.22) 32px);border-radius:20px;padding:22px 20px;border:1px solid rgba(176,139,110,.5)}
+    .teacher-quote{font-family:"Fraunces",Georgia,serif;font-size:17px;line-height:32px;margin:0 0 16px;color:var(--espresso)}
+    .teacher-marks-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-top:1px dashed rgba(176,139,110,.5);padding-top:12px}
+    .teacher-stamp-mini{width:78px;height:78px;display:none;transform:rotate(-8deg)}
+    .teacher-stamp-mini.visible{display:block}
+    .teacher-sig-block{text-align:right;margin-left:auto}
+    .teacher-sig-date{font-size:12px;color:var(--espresso-mid);display:block}
+    .teacher-sig-badge{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:700;color:var(--terracotta);font-size:18px}
+    .wall-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:22px}
+    .wall-header h2{margin:0;font-size:clamp(1.7rem,3.4vw,2.35rem)}
+    .db-status{font-size:13px;font-weight:600;color:var(--moss)}
+    .wishes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:20px}
+    .wish-paper-card{background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 29px,rgba(176,139,110,.2) 29px,rgba(176,139,110,.2) 30px);border-radius:22px;padding:22px 20px 18px;border:1px solid rgba(176,139,110,.44);box-shadow:0 12px 26px rgba(36,28,22,.06);display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s var(--ease-spring)}
+    .wish-paper-card:hover{transform:translateY(-4px)}
+    .wish-badge{display:inline-block;font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(139,157,131,.28);color:var(--moss);margin-bottom:10px;align-self:flex-start}
+    .wish-paper-card p{margin:0 0 16px;font-size:15px;line-height:30px;color:var(--espresso)}
+    .wish-card-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px dashed rgba(176,139,110,.45);padding-top:10px}
+    .wish-sign-name{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:16px;font-weight:700;color:var(--terracotta)}
+    .mini-seal{font-size:11px;font-weight:700;color:var(--moss);border:1.5px solid var(--moss);border-radius:99px;padding:2px 9px;transform:rotate(-4deg)}
+    .footer{margin-top:64px;text-align:center;font-size:14px;color:var(--espresso-mid);padding-top:20px;border-top:1px solid rgba(176,139,110,.35)}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.petal-layer{display:none}}
+  </style>
+</head>
+<body class="locked">
+
+  <div class="welcome-veil" id="welcomeVeil" role="button" tabindex="0" aria-label="Bấm bất kỳ đâu để bắt đầu">
+    <div class="welcome-card">
+      <div class="welcome-emblem" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </div>
+      <h2>Góc Gửi Lời Chúc Lớp 7A4</h2>
+      <p>Cùng nghe giai điệu sinh nhật và viết những lời chúc thật đẹp gửi tới Cô nhé!</p>
+      <span class="tap-hint">Bấm bất kỳ đâu để bắt đầu</span>
+    </div>
+  </div>
+
+  <div class="petal-layer" aria-hidden="true">
+    <svg class="petal" style="left:10%;--dur:15s;--delay:0s;--drift:40px" width="16" height="16" viewBox="0 0 20 20"><path d="M10 1 C15 6,16 14,10 19 C4 14,5 6,10 1Z" fill="#C66B3D"/></svg>
+    <svg class="petal" style="left:30%;--dur:18s;--delay:-4s;--drift:-38px" width="14" height="14" viewBox="0 0 20 20"><path d="M10 1 C15 6,16 14,10 19 C4 14,5 6,10 1Z" fill="#C08E3A"/></svg>
+    <svg class="petal" style="left:55%;--dur:16s;--delay:-8s;--drift:48px" width="15" height="15" viewBox="0 0 20 20"><path d="M10 1 C15 6,16 14,10 19 C4 14,5 6,10 1Z" fill="#8B9D83"/></svg>
+    <svg class="petal" style="left:82%;--dur:17s;--delay:-2s;--drift:-34px" width="15" height="15" viewBox="0 0 20 20"><path d="M10 1 C15 6,16 14,10 19 C4 14,5 6,10 1Z" fill="#C08E3A"/></svg>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <div class="island-shell">
+    <div class="dynamic-island" id="dynamicIsland" role="region" aria-label="Trình phát nhạc sinh nhật">
+      <div class="island-bar" id="islandBar">
+        <div class="island-meta">
+          <div class="disc-emblem"><div class="disc-center"></div></div>
+          <div class="song-text">
+            <p class="song-title" id="songTitle">Khúc Hát Mừng Sinh Nhật tặng Cô</p>
+            <p class="song-sub" id="songSub">Happy Birthday!</p>
+          </div>
+        </div>
+        <div class="island-right">
+          <div class="eq-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <button type="button" class="pill-play-btn" id="miniPlayBtn" aria-label="Phát hoặc tạm dừng"><svg id="miniIcon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+          <button type="button" class="pill-play-btn close-x" id="closeIslandBtn" aria-label="Thu gọn trình phát" title="Thu gọn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+        </div>
+      </div>
+      <div class="island-panel" id="islandPanel">
+        <div class="seek-wrap" id="seekWrap"><div class="seek-bar" id="seekBar"><div class="seek-fill" id="seekFill"><div class="seek-thumb"></div></div></div></div>
+        <div class="seek-times"><span id="curTime">0:00</span><span id="durTime">0:00</span></div>
+        <div class="panel-controls">
+          <div class="track-switchers"><button type="button" class="track-btn active" data-track="0">Bản 1</button><button type="button" class="track-btn" data-track="1">Bản 2</button><button type="button" class="track-btn" data-track="2">Cry For Me</button></div>
+          <div class="transport">
+            <button type="button" class="round-btn" id="prevBtn" aria-label="Bài trước"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
+            <button type="button" class="round-btn" id="rewBtn" aria-label="Tua lùi 10 giây">-10s</button>
+            <button type="button" class="round-btn primary" id="mainPlayBtn" aria-label="Phát hoặc tạm dừng"><svg id="mainIcon" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+            <button type="button" class="round-btn" id="fwdBtn" aria-label="Tua tới 10 giây">+10s</button>
+            <button type="button" class="round-btn" id="nextBtn" aria-label="Bài tiếp theo"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 18h2V6h-2zM6 18l8.5-6L6 6z"/></svg></button>
+          </div>
+        </div>
+        <div class="volume-row">
+          <button type="button" class="vol-icon-btn" id="muteBtn" aria-label="Tắt hoặc bật tiếng"><svg id="volIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg></button>
+          <input type="range" class="vol-slider" id="volSlider" min="0" max="100" value="29" aria-label="Tuỳ chỉnh âm lượng" />
+          <span class="vol-pct" id="volPct">29%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgAudio" preload="auto"></audio>
+
+  <main class="container">
+    <header class="intro-banner">
+      <div class="class-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span>Góc Học Sinh Lớp 7A4</span></div>
+      <h1>Viết Lời Chúc Gửi Cô Trâm</h1>
+      <p>Các bạn viết lời chúc ngay lên tờ giấy bên dưới, bấm <strong>Ký tên</strong> và <strong>Đóng dấu</strong> rồi gửi đi để Cô và cả lớp cùng đọc nhé!</p>
+    </header>
+
+    <section class="student-paper-wrap">
+      <form class="paper-composer" id="studentWishForm">
+        <svg class="floral-corner" viewBox="0 0 140 140" aria-hidden="true">
+          <path d="M132 10 Q96 34 74 72" fill="none" stroke="#606C38" stroke-width="2" stroke-linecap="round"/>
+          <ellipse cx="106" cy="22" rx="14" ry="6" transform="rotate(-24 106 22)" fill="#8B9D83"/><ellipse cx="86" cy="44" rx="13" ry="5.5" transform="rotate(-48 86 44)" fill="#8B9D83"/><ellipse cx="114" cy="52" rx="12" ry="5" transform="rotate(14 114 52)" fill="#606C38"/>
+          <circle cx="92" cy="28" r="10" fill="#C66B3D"/><circle cx="92" cy="28" r="4.5" fill="#C08E3A"/>
+        </svg>
+        <h2>Tờ Giấy Lời Chúc Của Bạn</h2>
+        <div class="line-field"><label for="studentNameInput">Họ và tên của bạn</label><input type="text" class="line-input" id="studentNameInput" placeholder="Ví dụ: Tên - 7A4" required maxlength="60" /></div>
+        <div class="line-field"><label for="studentWishInput">Lời chúc gửi Cô</label><textarea class="line-textarea" id="studentWishInput" rows="3" placeholder="Viết những điều bạn muốn chúc cô nhân ngày sinh nhật..." required maxlength="320"></textarea></div>
+        <div class="paper-auth-row">
+          <div class="stamp-spot" id="studentStampSpot">
+            <div class="stamp-placeholder">Chưa đóng dấu</div>
+            <svg class="student-seal-svg" viewBox="0 0 120 120" aria-label="Con dấu lớp 7A4"><circle cx="60" cy="60" r="52" fill="none" stroke="#606C38" stroke-width="3.5" stroke-dasharray="6 2"/><circle cx="60" cy="60" r="44" fill="none" stroke="#606C38" stroke-width="1.6"/><text x="60" y="45" text-anchor="middle" font-family="Epilogue,sans-serif" font-weight="800" font-size="10.5" fill="#606C38">HỌC SINH</text><line x1="26" y1="54" x2="94" y2="54" stroke="#606C38" stroke-width="1.4"/><text x="60" y="68" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="14" fill="#606C38">LỚP 7A4</text><line x1="26" y1="74" x2="94" y2="74" stroke="#606C38" stroke-width="1.4"/><text x="60" y="88" text-anchor="middle" font-family="Epilogue,sans-serif" font-weight="700" font-size="9" fill="#606C38">CHÚC MỪNG</text></svg>
+          </div>
+          <div class="sign-spot" id="studentSignSpot">
+            <div class="sign-caption">Chữ ký người gửi</div>
+            <div class="sign-line"><svg width="160" height="36" viewBox="0 0 160 36" style="position:absolute;bottom:2px;left:50%;transform:translateX(-50%);pointer-events:none"><path class="ink-flourish" d="M12 28 C34 16,62 32,92 24 C118 18,136 28,150 22" fill="none" stroke="rgba(198,107,61,.45)" stroke-width="2" stroke-linecap="round"/></svg><span class="signed-name-preview" id="signedNamePreview">Lớp 7A4</span></div>
+          </div>
+        </div>
+        <div class="paper-btn-bar">
+          <div class="pair-btns">
+            <button type="button" class="btn-organic ochre" id="studentSignBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg><span>Ký tên</span></button>
+            <button type="button" class="btn-organic soft" id="studentStampBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 20h14"/><path d="M7 16h10l-1-4H8l-1 4z"/><path d="M12 12V7a3 3 0 1 0-3-3"/></svg><span>Đóng dấu</span></button>
+          </div>
+          <button type="submit" class="btn-organic moss">Gửi lời chúc</button>
+        </div>
+        <p class="form-status" id="studentFormStatus"></p>
+      </form>
+
+      <aside class="teacher-status-card" aria-label="Lời ước của cô ">
+        <span class="ochre-pill">Từ Cô Chủ Nhiệm</span>
+        <h3>Lời Ước Của Cô </h3>
+        <div class="teacher-paper-preview">
+          <p class="teacher-quote" id="teacherQuoteView">Cô chưa ghi điều ước mới — khi cô viết, ký tên và đóng dấu ở trang của cô, cả lớp sẽ thấy ngay tại đây!</p>
+          <div class="teacher-marks-row">
+            <svg class="teacher-stamp-mini" id="teacherStampMini" viewBox="0 0 120 120" aria-label="Con dấu của cô"><circle cx="60" cy="60" r="52" fill="none" stroke="#C66B3D" stroke-width="3.5" stroke-dasharray="6 2"/><circle cx="60" cy="60" r="44" fill="none" stroke="#C66B3D" stroke-width="1.6"/><text x="60" y="45" text-anchor="middle" font-family="Epilogue,sans-serif" font-weight="800" font-size="10.5" fill="#C66B3D">CÔ BÍCH TRÂM</text><line x1="26" y1="54" x2="94" y2="54" stroke="#C66B3D" stroke-width="1.4"/><text x="60" y="68" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="13" fill="#C66B3D">LỚP 7A4</text><line x1="26" y1="74" x2="94" y2="74" stroke="#C66B3D" stroke-width="1.4"/><text x="60" y="88" text-anchor="middle" font-family="Epilogue,sans-serif" font-weight="700" font-size="9.5" fill="#C66B3D">ĐÃ XÁC NHẬN</text></svg>
+            <div class="teacher-sig-block"><span class="teacher-sig-date" id="teacherStampView">Chờ cô xác nhận</span><span class="teacher-sig-badge" id="teacherSigView"></span></div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section aria-label="Bảng lời chúc của lớp 7A4">
+      <div class="wall-header"><h2>Bảng Lời Chúc Cả Lớp Đã Gửi</h2><span class="db-status" id="dbStatus">Syncing in progress...</span></div>
+      <div class="wishes-grid" id="wishesGrid">
+        <article class="wish-paper-card"><div><span class="wish-badge">Tổ 1 — 7A4</span><p>Nhân dịp sinh nhật cô, tập thể Tổ 1 xin gửi đến cô lời chúc sức khỏe, bình an và luôn tràn đầy nhiệt huyết với sự nghiệp trồng người. Cảm ơn cô vì đã luôn tận tâm dìu dắt và truyền cảm hứng cho chúng em mỗi ngày!</p></div><div class="wish-card-foot"><span class="wish-sign-name">Đại diện Tổ 1</span><span class="mini-seal">7A4</span></div></article>
+        <article class="wish-paper-card"><div><span class="wish-badge">Tổ 2 — 7A4</span><p>Chúc mừng sinh nhật người "Mẹ Hiền" thứ hai của chúng em! Tổ 2 chúc cô bước sang tuổi mới luôn rạng rỡ, vui vẻ, bớt đi những lo toan và lúc nào cũng giữ mãi nụ cười tươi trên môi. Chúng em yêu cô rất nhiều!</p></div><div class="wish-card-foot"><span class="wish-sign-name">Đại diện Tổ 2</span><span class="mini-seal">7A4</span></div></article>
+        <article class="wish-paper-card"><div><span class="wish-badge">Tổ 3 — 7A4</span><p>Happy Birthday Cô! Nhân ngày đặc biệt này, Tổ 3 chúc cô mãi trẻ trung, xinh đẹp, thần thái ngời ngời và luôn giữ vững phong độ "đỉnh của chóp" để tiếp tục đồng hành cùng những đứa học trò siêu quậy nhưng cực kỳ ngoan ngoãn này ạ!</p></div><div class="wish-card-foot"><span class="wish-sign-name">Đại diện Tổ 3</span><span class="mini-seal">7A4</span></div></article>
+        <article class="wish-paper-card"><div><span class="wish-badge">Tổ 4 — 7A4</span><p>Mừng sinh nhật cô! Tập thể Tổ 4 chúc cô có một ngày thật nhiều niềm vui, nhận được thật nhiều hoa và quà. Chúc cô tuổi mới vạn sự như ý, gặt hái thêm nhiều thành công trong công việc và luôn hạnh phúc bên gia đình nhỏ của mình!</p></div><div class="wish-card-foot"><span class="wish-sign-name">Đại diện Tổ 4</span><span class="mini-seal">7A4</span></div></article>
+      </div>
+    </section>
+
+    <footer class="footer">Cổng gửi lời chúc by QH</footer>
+  </main>
+
+  <script>
+    (function () {
+      const FIREBASE_DB_URL = "https://happybirthdaycotram-default-rtdb.asia-southeast1.firebasedatabase.app";
+      const VOL_STORAGE_KEY = "7a4_user_volume_v1";
+
+      function getInitialVolume() {
+        try {
+          const saved = localStorage.getItem(VOL_STORAGE_KEY);
+          if (saved !== null) {
+            const parsed = parseInt(saved, 10);
+            if (!isNaN(parsed) && parsed >= 0 && parsed <= 100) return parsed;
+          }
+        } catch (e) {}
+        return 28 + Math.floor(Math.random() * 3);
+      }
+      function persistUserVolume(pct) {
+        try { localStorage.setItem(VOL_STORAGE_KEY, String(pct)); } catch (e) {}
+      }
+
+      const canvas = document.getElementById("confettiCanvas"), ctx = canvas.getContext("2d");
+      let particles = [], rafId = null;
+      function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+      resizeCanvas(); window.addEventListener("resize", resizeCanvas, { passive: true });
+      function stepParticles() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i]; p.x += p.vx; p.y += p.vy; p.vy += 0.14; p.vx *= 0.985; p.alpha -= p.decay;
+          if (p.alpha <= 0) { particles.splice(i, 1); continue; }
+          ctx.globalAlpha = p.alpha; ctx.fillStyle = p.color; ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.globalAlpha = 1; rafId = particles.length > 0 ? requestAnimationFrame(stepParticles) : null;
+      }
+      function burstConfetti(x, y, count) {
+        const colors = ["#C66B3D", "#C08E3A", "#8B9D83", "#D4B895", "#606C38"];
+        for (let i = 0; i < Math.min(count, 42); i++) {
+          const a = Math.random() * Math.PI * 2, s = 2 + Math.random() * 5.6;
+          particles.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 2, size: 2.5 + Math.random() * 3.5, color: colors[i % colors.length], alpha: 1, decay: 0.015 + Math.random() * 0.01 });
+        }
+        if (!rafId) rafId = requestAnimationFrame(stepParticles);
+      }
+
+      const songs = [
+        { src: "nhac1.mp3", title: "Khúc Hát Mừng Sinh Nhật tặng Cô", sub: "Happy Birthday!" },
+        { src: "nhac2.mp3", fallback: "nhac2.mpe", title: "Khúc Hát Mừng Sinh Nhật tặng Cô", sub: "Bản 2 • Lớp 7A4" },
+        { src: "cryforme.mp3", title: "Cry For Me", sub: "Cry For Me" }
+      ];
+      const welcomeVeil = document.getElementById("welcomeVeil"), island = document.getElementById("dynamicIsland"), islandBar = document.getElementById("islandBar"), islandPanel = document.getElementById("islandPanel"), closeIslandBtn = document.getElementById("closeIslandBtn");
+      const audio = document.getElementById("bgAudio"), songTitle = document.getElementById("songTitle"), songSub = document.getElementById("songSub");
+      const miniPlayBtn = document.getElementById("miniPlayBtn"), mainPlayBtn = document.getElementById("mainPlayBtn"), miniIcon = document.getElementById("miniIcon"), mainIcon = document.getElementById("mainIcon");
+      const prevBtn = document.getElementById("prevBtn"), nextBtn = document.getElementById("nextBtn"), rewBtn = document.getElementById("rewBtn"), fwdBtn = document.getElementById("fwdBtn");
+      const seekWrap = document.getElementById("seekWrap"), seekBar = document.getElementById("seekBar"), seekFill = document.getElementById("seekFill"), curTime = document.getElementById("curTime"), durTime = document.getElementById("durTime"), trackBtns = document.querySelectorAll(".track-btn");
+      const muteBtn = document.getElementById("muteBtn"), volIcon = document.getElementById("volIcon"), volSlider = document.getElementById("volSlider"), volPct = document.getElementById("volPct");
+
+      const initialVol = getInitialVolume();
+      let songIdx = 0, isPlaying = false, isMuted = initialVol === 0, lastVolume = initialVol > 0 ? initialVol : 29, isSeeking = false, chimeTimer = null, chimeCtx = null, triedFallbackSrc = false, entered = false;
+
+      function fmt(s) { if (!isFinite(s) || s < 0) return "0:00"; const m = Math.floor(s / 60), r = Math.floor(s % 60); return m + ":" + (r < 10 ? "0" : "") + r; }
+      function syncIcons(on) { const d = on ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>' : '<path d="M8 5v14l11-7z"/>'; miniIcon.innerHTML = d; mainIcon.innerHTML = d; island.classList.toggle("playing", on); }
+      function updateVolumeUI(pct) {
+        const c = Math.max(0, Math.min(100, Math.round(pct))); volSlider.value = c; volPct.textContent = c + "%";
+        volSlider.style.background = "linear-gradient(90deg,var(--terracotta) 0%,var(--ochre) " + c + "%,rgba(239,226,203,.18) " + c + "%)";
+        if (c === 0 || isMuted) volIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>';
+        else if (c < 45) volIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>';
+        else volIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>';
+      }
+      function applyVolume(pct, saveIt) {
+        const c = Math.max(0, Math.min(100, Math.round(pct)));
+        isMuted = c === 0; audio.muted = isMuted; audio.volume = c / 100;
+        if (c > 0) lastVolume = c;
+        updateVolumeUI(c);
+        if (saveIt) persistUserVolume(c);
+      }
+      applyVolume(initialVol, false);
+
+      volSlider.addEventListener("input", function (e) { e.stopPropagation(); applyVolume(parseInt(volSlider.value, 10), true); });
+      muteBtn.addEventListener("click", function (e) { e.stopPropagation(); if (isMuted || audio.volume === 0) applyVolume(lastVolume > 0 ? lastVolume : 29, true); else applyVolume(0, true); });
+
+      function stopChime() { if (chimeTimer) { clearInterval(chimeTimer); chimeTimer = null; } }
+      function startChime() {
+        stopChime(); const Ctx = window.AudioContext || window.webkitAudioContext; if (!Ctx) return;
+        if (!chimeCtx) chimeCtx = new Ctx(); if (chimeCtx.state === "suspended") chimeCtx.resume();
+        const mel = [261.63, 261.63, 293.66, 261.63, 349.23, 329.63, 261.63, 261.63, 293.66, 261.63, 392.0, 349.23]; let step = 0;
+        chimeTimer = setInterval(function () {
+          if (!isPlaying || isMuted || audio.volume === 0) return;
+          const o = chimeCtx.createOscillator(), g = chimeCtx.createGain(); o.type = "sine"; o.frequency.value = mel[step++ % mel.length];
+          g.gain.setValueAtTime(0.06 * audio.volume, chimeCtx.currentTime); g.gain.exponentialRampToValueAtTime(0.001, chimeCtx.currentTime + 0.42);
+          o.connect(g); g.connect(chimeCtx.destination); o.start(); o.stop(chimeCtx.currentTime + 0.44);
+        }, 520);
+      }
+
+      function loadTrack(idx, auto) {
+        songIdx = (idx + songs.length) % songs.length; const item = songs[songIdx]; triedFallbackSrc = false;
+        songTitle.textContent = item.title; songSub.textContent = item.sub;
+        trackBtns.forEach(function (b, i) { b.classList.toggle("active", i === songIdx); });
+        stopChime(); audio.src = item.src; audio.load(); seekFill.style.width = "0%"; curTime.textContent = "0:00"; durTime.textContent = "0:00";
+        if (auto) playTrack();
+      }
+      function playTrack() {
+        isPlaying = true; syncIcons(true);
+        const p = audio.play();
+        if (p && p.catch) p.catch(function () {
+          const item = songs[songIdx];
+          if (item.fallback && !triedFallbackSrc) { triedFallbackSrc = true; audio.src = item.fallback; audio.play().catch(startChime); }
+          else startChime();
+        });
+      }
+      function pauseTrack() { isPlaying = false; syncIcons(false); audio.pause(); stopChime(); }
+      function togglePlay(e) { if (e) e.stopPropagation(); isPlaying ? pauseTrack() : playTrack(); }
+
+      audio.addEventListener("error", function () { if (!isPlaying) return; const item = songs[songIdx]; if (item.fallback && !triedFallbackSrc) { triedFallbackSrc = true; audio.src = item.fallback; audio.play().catch(startChime); } else startChime(); });
+      closeIslandBtn.addEventListener("click", function (e) { e.stopPropagation(); island.classList.remove("expanded"); });
+      islandBar.addEventListener("click", function (e) { if (!e.target.closest("button")) island.classList.toggle("expanded"); });
+      islandPanel.addEventListener("click", function (e) { e.stopPropagation(); });
+      miniPlayBtn.addEventListener("click", togglePlay); mainPlayBtn.addEventListener("click", togglePlay);
+      prevBtn.addEventListener("click", function (e) { e.stopPropagation(); loadTrack(songIdx - 1, true); });
+      nextBtn.addEventListener("click", function (e) { e.stopPropagation(); loadTrack(songIdx + 1, true); });
+      rewBtn.addEventListener("click", function (e) { e.stopPropagation(); if (audio.duration) audio.currentTime = Math.max(0, audio.currentTime - 10); });
+      fwdBtn.addEventListener("click", function (e) { e.stopPropagation(); if (audio.duration) audio.currentTime = Math.min(audio.duration, audio.currentTime + 10); });
+      trackBtns.forEach(function (b) { b.addEventListener("click", function (e) { e.stopPropagation(); loadTrack(parseInt(b.dataset.track, 10), true); }); });
+      audio.addEventListener("timeupdate", function () { if (!audio.duration || isSeeking) return; seekFill.style.width = ((audio.currentTime / audio.duration) * 100) + "%"; curTime.textContent = fmt(audio.currentTime); durTime.textContent = fmt(audio.duration); });
+      audio.addEventListener("loadedmetadata", function () { durTime.textContent = fmt(audio.duration); });
+      audio.addEventListener("ended", function () { loadTrack(songIdx + 1, true); });
+      function scrubX(x) { if (!audio.duration) return; const r = seekBar.getBoundingClientRect(), ratio = Math.min(Math.max((x - r.left) / r.width, 0), 1); seekFill.style.width = (ratio * 100) + "%"; curTime.textContent = fmt(ratio * audio.duration); return ratio * audio.duration; }
+      seekWrap.addEventListener("pointerdown", function (e) { e.stopPropagation(); if (!audio.duration) return; isSeeking = true; seekWrap.setPointerCapture(e.pointerId); const t = scrubX(e.clientX); if (typeof t === "number") audio.currentTime = t; });
+      seekWrap.addEventListener("pointermove", function (e) { if (!isSeeking) return; const t = scrubX(e.clientX); if (typeof t === "number") audio.currentTime = t; });
+      seekWrap.addEventListener("pointerup", function () { isSeeking = false; }); seekWrap.addEventListener("pointercancel", function () { isSeeking = false; });
+
+      loadTrack(0, false);
+      function enterExperience() {
+        if (entered) return; entered = true;
+        document.body.classList.remove("locked"); welcomeVeil.classList.add("leaving");
+        playTrack(); burstConfetti(window.innerWidth / 2, window.innerHeight * 0.42, 36);
+        setTimeout(function () { welcomeVeil.style.display = "none"; }, 460);
+      }
+      welcomeVeil.addEventListener("click", enterExperience);
+      welcomeVeil.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); enterExperience(); } });
+
+      const studentWishForm = document.getElementById("studentWishForm"), studentNameInput = document.getElementById("studentNameInput"), studentWishInput = document.getElementById("studentWishInput"), studentSignBtn = document.getElementById("studentSignBtn"), studentStampBtn = document.getElementById("studentStampBtn"), studentSignSpot = document.getElementById("studentSignSpot"), studentStampSpot = document.getElementById("studentStampSpot"), signedNamePreview = document.getElementById("signedNamePreview"), studentFormStatus = document.getElementById("studentFormStatus");
+      const teacherQuoteView = document.getElementById("teacherQuoteView"), teacherStampView = document.getElementById("teacherStampView"), teacherSigView = document.getElementById("teacherSigView"), teacherStampMini = document.getElementById("teacherStampMini");
+      const wishesGrid = document.getElementById("wishesGrid"), dbStatus = document.getElementById("dbStatus");
+      let hasSigned = false, hasStamped = false, wishesList = [];
+
+      studentSignBtn.addEventListener("click", function () {
+        const v = studentNameInput.value.trim(); if (!v) { studentNameInput.focus(); studentFormStatus.textContent = "Bạn hãy nhập tên của mình ở dòng trên rồi bấm Ký tên nhé!"; return; }
+        hasSigned = true; signedNamePreview.textContent = v; studentSignSpot.classList.add("signed"); studentFormStatus.textContent = "Đã ký tên lên tờ giấy!";
+      });
+      studentNameInput.addEventListener("input", function () { if (hasSigned) signedNamePreview.textContent = studentNameInput.value.trim() || "Lớp 7A4"; });
+      studentStampBtn.addEventListener("click", function () { hasStamped = true; studentStampSpot.classList.add("stamped"); studentFormStatus.textContent = "Đã đóng dấu Lớp 7A4 lên tờ giấy!"; });
+
+      function renderAllWishes(list) {
+        document.querySelectorAll(".wish-paper-card.from-db").forEach(function (el) { el.remove(); });
+        list.forEach(function (item) {
+          const card = document.createElement("article"); card.className = "wish-paper-card from-db";
+          const top = document.createElement("div"), badge = document.createElement("span"); badge.className = "wish-badge"; badge.textContent = "Lời chúc học sinh 7A4";
+          const p = document.createElement("p"); p.textContent = item.content; top.appendChild(badge); top.appendChild(p);
+          const foot = document.createElement("div"); foot.className = "wish-card-foot";
+          const sign = document.createElement("span"); sign.className = "wish-sign-name"; sign.textContent = item.signed ? item.sender : ("Từ: " + item.sender); foot.appendChild(sign);
+          if (item.stamped) { const seal = document.createElement("span"); seal.className = "mini-seal"; seal.textContent = "ĐÃ ĐÓNG DẤU 7A4"; foot.appendChild(seal); }
+          card.appendChild(top); card.appendChild(foot); wishesGrid.appendChild(card);
+        });
+      }
+
+      studentWishForm.addEventListener("submit", function (e) {
+        e.preventDefault(); const sender = studentNameInput.value.trim(), content = studentWishInput.value.trim(); if (!sender || !content) return;
+        const newWish = { id: Date.now(), sender, content, signed: hasSigned, stamped: hasStamped };
+        wishesList.push(newWish); renderAllWishes(wishesList);
+        try { localStorage.setItem("7a4_student_wishes_v3", JSON.stringify(wishesList)); } catch (err) {}
+        studentNameInput.value = ""; studentWishInput.value = ""; hasSigned = false; hasStamped = false;
+        studentSignSpot.classList.remove("signed"); studentStampSpot.classList.remove("stamped");
+        studentFormStatus.textContent = "Đang gửi lời chúc tới cô..."; burstConfetti(window.innerWidth / 2, window.innerHeight * 0.5, 38);
+        fetch(FIREBASE_DB_URL + "/birthday7a4/wishes.json", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(newWish) })
+          .then(function (r) { if (!r.ok) throw new Error(); studentFormStatus.textContent = "Đã gửi lời chúc lên bảng chung cho cô và cả lớp cùng thấy!"; })
+          .catch(function () { studentFormStatus.textContent = "Đã lưu tạm trên máy (kiểm tra kết nối mạng)."; });
+      });
+
+      function syncFromFirebase() {
+        fetch(FIREBASE_DB_URL + "/birthday7a4.json")
+          .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+          .then(function (data) {
+            if (data && data.teacherWish && data.teacherWish.text) {
+              const tw = data.teacherWish; teacherQuoteView.textContent = "“" + tw.text + "”";
+              teacherStampMini.classList.toggle("visible", Boolean(tw.stamped));
+              teacherStampView.textContent = tw.dateLabel ? ("Lưu ngày " + tw.dateLabel) : "Đã lưu";
+              teacherSigView.textContent = tw.signed ? "Ký tên: Bích Trâm" : "";
+            }
+            if (data && data.wishes) {
+              wishesList = Object.keys(data.wishes).map(function (k) { return data.wishes[k]; }).sort(function (a, b) { return a.id - b.id; });
+              renderAllWishes(wishesList); try { localStorage.setItem("7a4_student_wishes_v3", JSON.stringify(wishesList)); } catch (err) {}
+            }
+            dbStatus.textContent = "Sync successful!";
+          })
+          .catch(function () { dbStatus.textContent = "Đang hiển thị bản lưu tạm (Có thể do bạn chưa có mạng!)"; });
+      }
+
+      try { const cw = JSON.parse(localStorage.getItem("7a4_student_wishes_v3") || "[]"); if (Array.isArray(cw)) { wishesList = cw; renderAllWishes(wishesList); } } catch (e) {}
+      syncFromFirebase();
+      setInterval(function () { if (document.visibilityState === "visible") syncFromFirebase(); }, 12000);
+    })();
+  </script>
+</body>
+</html>
